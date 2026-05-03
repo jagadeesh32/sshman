@@ -1,0 +1,29 @@
+# Zig build outputs
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local runtime/config data
+.sshman/
+sessions.conf
