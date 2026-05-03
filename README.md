@@ -1,8 +1,4 @@
-Here’s a **complete, high-quality `claude.md` prompt** you can use to generate your terminal-based SSH manager project in **Zig**. I’ve structured it like a real engineering spec so Claude (or any LLM) produces serious, production-ready output instead of toy code.
-
----
-
-# 📄 `claude.md` — SSH Manager (Terminal UI, Zig)
+# 📄 SSH Manager (Terminal UI, Zig)
 
 ```md
 # Project: Terminal-based SSH Session Manager (Zig)
